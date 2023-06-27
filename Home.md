@@ -1,1 +1,1 @@
-Welcome to the biblioteca-proa-2023 wiki!
+Pagina inicial de la wiki, dirigirse al [resumen general](https://github.com/rjvivas/biblioteca-proa-2023/wiki/Resumen-general)
