@@ -42,7 +42,7 @@ Para empezar este sprint de biblioteca escolar nos dividimos en 3 grupos (progra
 Base de datos | Facundo Herrera, Joaquín Carena, Pablo Reinoso, Alan Rodríguez
 -- | --
 Programación | Luca Brochero, Lautaro Quevedo, Miqueas Allende
-Diseño | Lisandro Demarco, Santi Mathieu, Julián Bergero, Sofia Luna
+Diseño | Lisandro Demarco, Santiago Mathieu, Julián Bergero, Sofia Luna
 
 </div></b><!--EndFragment-->
 </body>
